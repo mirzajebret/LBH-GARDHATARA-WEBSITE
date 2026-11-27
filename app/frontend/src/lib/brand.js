@@ -1,16 +1,35 @@
+const rawPhone = "+62 21 388 15 233";
+const rawWa = "+62 851 9688 8740";
+
 export const BRAND = {
     name: "LBH Garuda Dharma Nusantara",
     shortName: "LBH Gardhatara",
     logo: "/images/LBH-Gardanusa-MainLogo.webp",
-    phone: "+62 21 388 15 233",
-    whatsappNumber: "+62 851 9688 8740",
+    phone: rawPhone,
+    phoneClean: "+622138815233",
+    whatsappNumber: rawWa,
+    whatsappClean: "6285196888740",
     email: "lbh.gardhatara@gmail.com",
     address: {
         line1: "Gedung Multika Lantai 4 Suites 408",
-        line2: "Jl. Mampang Prapatan Raya Kav. 71\u201373",
+        line2: "Jl. Mampang Prapatan Raya Kav. 71–73",
         city: "Jakarta Selatan, DKI Jakarta",
     },
     domain: "lbh-gardhatara.com",
+    socials: {
+        instagram: {
+            name: "Instagram",
+            handle: "lbhgardhatara",
+            display: "lbhgardhatara",
+            url: "https://www.instagram.com/lbhgardhatara",
+        },
+        tiktok: {
+            name: "TikTok",
+            handle: "@lbh.gardhatara",
+            display: "@lbh.gardhatara",
+            url: "https://www.tiktok.com/@lbh.gardhatara",
+        },
+    },
 };
 
 export const COLORS = {

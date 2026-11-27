@@ -47,7 +47,7 @@ export const Hero = () => {
                                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                             </a>
                             <a
-                                href={`https://wa.me/${BRAND.whatsappNumber}`}
+                                href={`https://wa.me/${BRAND.whatsappClean}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 data-testid="hero-contact-button"

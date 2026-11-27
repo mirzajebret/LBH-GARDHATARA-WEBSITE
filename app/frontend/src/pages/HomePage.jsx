@@ -197,7 +197,7 @@ export const HomePage = () => {
                                     <ArrowRight className="h-4 w-4" />
                                 </Link>
                                 <a
-                                    href={`https://wa.me/${BRAND.whatsappNumber}`}
+                                    href={`https://wa.me/${BRAND.whatsappClean}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center gap-3 border border-white/20 hover:border-[#D4AF37] text-white hover:text-[#D4AF37] px-7 py-3.5 font-semibold text-sm tracking-wide transition-colors rounded-full"
@@ -211,7 +211,7 @@ export const HomePage = () => {
                         {/* Right — Info Kontak Cards */}
                         <div className="flex flex-col gap-4 hidden md:block">
                             <a
-                                href={`tel:${BRAND.phone}`}
+                                href={`tel:${BRAND.phoneClean}`}
                                 className="flex items-center gap-4 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#D4AF37]/40 rounded-2xl p-5 transition-all group"
                             >
                                 <div className="w-12 h-12 rounded-xl bg-[#D4AF37]/15 flex items-center justify-center shrink-0 group-hover:bg-[#D4AF37]/25 transition-colors">
@@ -224,7 +224,7 @@ export const HomePage = () => {
                             </a>
 
                             <a
-                                href={`https://wa.me/${BRAND.whatsappNumber}`}
+                                href={`https://wa.me/${BRAND.whatsappClean}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="flex items-center gap-4 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#D4AF37]/40 rounded-2xl p-5 transition-all group"

@@ -19,7 +19,7 @@ export const CTAContact = () => {
         const text = encodeURIComponent(
             `Halo LBH Gardhatara,\n\nNama: ${form.name}\nEmail: ${form.email}\nTelepon: ${form.phone}\n\nPesan:\n${form.message}`
         );
-        window.open(`https://wa.me/${BRAND.whatsappNumber}?text=${text}`, "_blank");
+        window.open(`https://wa.me/${BRAND.whatsappClean}?text=${text}`, "_blank");
         setSubmitted(true);
         toast.success("Permintaan konsultasi terkirim ke WhatsApp kami.");
     };
@@ -59,7 +59,7 @@ export const CTAContact = () => {
                             <Send className="h-4 w-4" />
                         </a>
                         <a
-                            href={`https://wa.me/${BRAND.whatsappNumber}`}
+                            href={`https://wa.me/${BRAND.whatsappClean}`}
                             target="_blank"
                             rel="noopener noreferrer"
                             data-testid="cta-whatsapp"

@@ -285,7 +285,7 @@ export const ArticleDetailPage = () => {
                                             <ChevronRight className="h-4 w-4" />
                                         </Link>
                                         <a
-                                            href={`https://wa.me/${BRAND.whatsappNumber}`}
+                                            href={`https://wa.me/${BRAND.whatsappClean}`}
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             className="inline-flex items-center justify-center gap-2 border border-white/40 hover:border-white text-white hover:bg-white/10 px-6 py-3 font-semibold text-sm tracking-wide transition-colors"

@@ -33,6 +33,7 @@ export const translations = {
         footer: {
             tagline: "Lembaga Bantuan Hukum yang berkomitmen pada keadilan, perlindungan hak asasi manusia, dan pemberdayaan masyarakat melalui akses hukum yang adil.",
             navTitle: "Navigasi",
+            contactTitle: "Kontak & Media Sosial",
             navLinks: [
                 { label: "Tentang Kami", href: "/tentang" },
                 { label: "Bantuan Hukum", href: "/layanan" },
@@ -480,6 +481,8 @@ export const translations = {
                 Telepon: "Telepon",
                 WhatsApp: "WhatsApp",
                 Email: "Email",
+                Instagram: "Instagram",
+                TikTok: "TikTok",
             },
         },
     },
@@ -515,6 +518,7 @@ export const translations = {
         footer: {
             tagline: "A Legal Aid Institution committed to justice, protection of human rights, and community empowerment through fair legal access.",
             navTitle: "Navigation",
+            contactTitle: "Contact & Social Media",
             navLinks: [
                 { label: "About Us", href: "/tentang" },
                 { label: "Legal Aid", href: "/layanan" },
@@ -964,6 +968,8 @@ export const translations = {
                 Telepon: "Phone",
                 WhatsApp: "WhatsApp",
                 Email: "Email",
+                Instagram: "Instagram",
+                TikTok: "TikTok",
             },
         },
     },

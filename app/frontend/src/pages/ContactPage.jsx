@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 import emailjs from "@emailjs/browser";
-import { MessageCircle, Phone, Mail, MapPin, Send, CheckCircle2, Loader2 } from "lucide-react";
+import { MessageCircle, Phone, Mail, MapPin, Send, CheckCircle2, Loader2, Instagram } from "lucide-react";
 import { BRAND } from "@/lib/brand";
 import { toast } from "sonner";
 import { PageHero } from "@/components/site/PageHero";
@@ -13,18 +13,35 @@ import {
 import { useLanguage } from "@/lib/LanguageContext";
 import { translations } from "@/lib/translations";
 
-const CONTACT_ICON_MAP = { Alamat: MapPin, Telepon: Phone, WhatsApp: MessageCircle, Email: Mail };
+const TikTokIcon = ({ className = "h-4 w-4", ...props }) => (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} {...props}>
+        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.49 6.3 6.3 0 0 0 1.87-4.49V8.58a8.27 8.27 0 0 0 4.84 1.55v-3.44h-.94z" />
+    </svg>
+);
+
+const CONTACT_ICON_MAP = {
+    Alamat: MapPin,
+    Telepon: Phone,
+    WhatsApp: MessageCircle,
+    Email: Mail,
+    Instagram: Instagram,
+    TikTok: TikTokIcon,
+};
 const CONTACT_HREFS = {
     Alamat: "https://maps.google.com/?q=Gedung+Multika+Mampang+Jakarta+Selatan",
-    Telepon: `tel:${BRAND.phone}`,
-    WhatsApp: `https://wa.me/${BRAND.whatsappNumber}`,
+    Telepon: `tel:${BRAND.phoneClean}`,
+    WhatsApp: `https://wa.me/${BRAND.whatsappClean}`,
     Email: `mailto:${BRAND.email}`,
+    Instagram: BRAND.socials.instagram.url,
+    TikTok: BRAND.socials.tiktok.url,
 };
 const CONTACT_VALUES = {
     Alamat: `${BRAND.address.line1}, ${BRAND.address.line2}, ${BRAND.address.city}`,
     Telepon: BRAND.phone,
     WhatsApp: BRAND.whatsappNumber,
     Email: BRAND.email,
+    Instagram: BRAND.socials.instagram.display,
+    TikTok: BRAND.socials.tiktok.display,
 };
 
 export const ContactPage = () => {
@@ -53,7 +70,7 @@ export const ContactPage = () => {
             const text = encodeURIComponent(
                 `${t.waMessage}\n\n${t.waName}: ${form.name}\n${t.waEmail}: ${form.email}\n${t.waPhone}: ${form.phone}\n${t.waSubject}: ${form.subject}\n\n${t.waMessageLabel}:\n${form.message}`
             );
-            window.open(`https://wa.me/${BRAND.whatsappNumber}?text=${text}`, "_blank");
+            window.open(`https://wa.me/${BRAND.whatsappClean}?text=${text}`, "_blank");
             setSubmitted(true);
             toast.success(t.toastSuccess);
             return;
@@ -85,7 +102,7 @@ export const ContactPage = () => {
         }
     };
 
-    const contactKeys = ["Alamat", "Telepon", "WhatsApp", "Email"];
+    const contactKeys = ["Alamat", "Telepon", "WhatsApp", "Email", "Instagram", "TikTok"];
 
     return (
         <>
@@ -153,7 +170,7 @@ export const ContactPage = () => {
                             {/* WhatsApp Direct */}
                             <div className="mt-10">
                                 <a
-                                    href={`https://wa.me/${BRAND.whatsappNumber}`}
+                                    href={`https://wa.me/${BRAND.whatsappClean}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center gap-3 bg-[#25D366] hover:bg-[#20BA5A] text-white px-6 py-4 font-semibold text-sm tracking-wide transition-colors"
@@ -306,7 +323,7 @@ export const ContactPage = () => {
             <section className="h-80 md:h-[420px] bg-slate-200 relative overflow-hidden border-y border-slate-200" id="peta">
                 <iframe
                     title="Lokasi LBH Gardhatara"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.3523948555!2d106.81902!3d-6.24944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e3a8d39f7b%3A0x26f4f6cde3e5c3e6!2sGedung%20Multika%2C%20Jl.%20Mampang%20Prpt.%20Raya%20No.71%2C%20Jakarta%20Selatan!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4467.042407247449!2d106.82687092!3d-6.24871209!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f33ad619a971%3A0xaf0cc8eeb81fc41c!2sMultika%20Group!5e1!3m2!1sen!2sid!4v1795749190194!5m2!1sen!2sid"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
